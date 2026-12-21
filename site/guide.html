@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0d0a3a">
+  <title>Guide: how to boost your phone and free up space with PhoneSaar</title>
+  <meta name="description" content="A step-by-step guide to PhoneSaar: set it up once, boost your Android phone, free up storage, stop battery drainers, turn off bloat and undo anything.">
+  <link rel="canonical" href="https://pallavsharmaofficial.github.io/PhoneSaar/guide.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="PhoneSaar guide: boost your phone and free up space">
+  <meta property="og:description" content="Set it up once, boost, free up storage, stop battery drainers, turn off bloat, and undo anything.">
+  <meta property="og:url" content="https://pallavsharmaofficial.github.io/PhoneSaar/guide.html">
+  <meta property="og:image" content="https://pallavsharmaofficial.github.io/PhoneSaar/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .toc { background: var(--surface-glass); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 18px 22px; margin: 8px 0 10px; }
+    .toc p { margin: 0 0 .5em; font-weight: 700; }
+    .toc ol { margin: 0; padding-left: 1.3em; columns: 2 220px; column-gap: 28px; }
+    .toc li { margin-bottom: 6px; break-inside: avoid; }
+    .narrow h2 { scroll-margin-top: 90px; }
+    .narrow h3 { font-size: 1.08rem; margin-top: 1.4em; }
+    .gtable { width: 100%; border-collapse: collapse; margin: 10px 0 18px; font-size: .96rem; }
+    .gtable th, .gtable td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .gtable th { font-weight: 700; }
+    .tag { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: .8rem; font-weight: 700; background: var(--good-bg); color: var(--good); white-space: nowrap; }
+    .tag.warn { background: var(--warn-bg); color: var(--warn); }
+    .narrow .steps { margin-top: 12px; }
+    .narrow .acc { margin-top: 14px; }
+    .ui { font-weight: 700; color: var(--text); }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="PhoneSaar home">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#14b8a6"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><path fill="#fff" d="M17.8 5 8 18h6.200L13 27l10-13.500h-6.300z"/></svg>
+        <span>Phone<em>Saar</em></span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a class="hide-m" href="./#features">Features</a>
+        <a class="hide-m" href="./#safety">Safety</a>
+        <a class="hide-m" href="launcher.html">Launcher</a>
+        <a class="keep" href="./#download">Download</a>
+        <a class="hide-m" href="./app/">Open web app</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-head"><div class="mesh" aria-hidden="true"><i></i><i></i></div><div class="wrap"><p class="eyebrow">Guide</p><h1>Boost your phone and free up space, the right way.</h1></div></div>
+
+  <main id="main" class="narrow">
+    <p class="lead">This guide takes you from install to a faster, cooler, roomier phone in about 10 minutes. Do the one-time setup once, then a 30-second routine keeps the phone fast.</p>
+
+    <nav class="toc" aria-label="On this page">
+      <p>On this page</p>
+      <ol>
+        <li><a href="#promise">What PhoneSaar will and won't do</a></li>
+        <li><a href="#install">Install the app</a></li>
+        <li><a href="#home">Check your phone's health</a></li>
+        <li><a href="#setup">One-time setup (Power tools)</a></li>
+        <li><a href="#boost">Boost properly</a></li>
+        <li><a href="#space">Free up storage space</a></li>
+        <li><a href="#battery">Stop battery drainers</a></li>
+        <li><a href="#debloat">Turn off bloat</a></li>
+        <li><a href="#fixups">Fix-ups</a></li>
+        <li><a href="#report">Check the result</a></li>
+        <li><a href="#undo">Undo anything</a></li>
+        <li><a href="#widget">Widget and quick tile</a></li>
+        <li><a href="#other">TV, another phone, or a computer</a></li>
+        <li><a href="#routine">Your routine</a></li>
+        <li><a href="#help">If something doesn't work</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="promise">1. What PhoneSaar will and won't do</h2>
+    <ul class="tick-list">
+      <li><b>Never</b> deletes your photos, uninstalls apps, clears app data, logs you out or factory-resets.</li>
+      <li>Every app it turns off or limits is <b>asked first</b>, one by one.</li>
+      <li>Every change is written to <b>Undo</b>, so one tap puts it back.</li>
+      <li>Everything runs on your phone. Nothing is uploaded.</li>
+    </ul>
+    <p>Because it never deletes your files, PhoneSaar frees space by clearing temporary files and pointing you to the right cleaner. The big wins (old videos, WhatsApp media) are still your choice. Section 6 shows how.</p>
+
+    <h2 id="install">2. Install the app</h2>
+    <ol class="steps">
+      <li>On the phone, open <a href="https://github.com/pallavsharmaofficial/PhoneSaar/releases/download/latest/phonesaar.apk"><b>Download PhoneSaar (APK)</b></a> in Chrome.</li>
+      <li>Open the downloaded file. If Android asks, choose <span class="ui">Settings → Allow from this source</span> for Chrome, go back and tap <span class="ui">Install</span>. This appears because the app isn't from the Play Store.</li>
+      <li>Open PhoneSaar and pick <b>English</b> or <b>हिन्दी</b>. You can switch later in <span class="ui">Settings → Language</span>.</li>
+    </ol>
+    <p class="fine">Needs Android 8.0 or newer. A newer APK installs over the old one and nothing is lost.</p>
+
+    <h2 id="home">3. Check your phone's health (Home tab)</h2>
+    <p>The <span class="ui">Home</span> tab works straight away, with no setup. It shows <b>Memory</b>, <b>Storage</b>, <b>Battery</b>, <b>Temperature</b>, <b>Battery health</b> and <b>Heat control</b>, with a plain verdict at the top:</p>
+    <table class="gtable">
+      <thead><tr><th>You see</th><th>Do this</th></tr></thead>
+      <tbody>
+        <tr><td>Your phone is fine</td><td>Nothing. Don't boost for the sake of it.</td></tr>
+        <tr><td>Memory is almost full</td><td>Tap <span class="ui">Boost</span> (section 5).</td></tr>
+        <tr><td>Storage is almost full</td><td>Follow section 6. Phones slow down badly under about 10% free.</td></tr>
+        <tr><td>The phone is hot / slowing itself down</td><td>Take it out of its cover, keep it out of the sun, stop charging for a while, then check <a href="#battery">Battery drainers</a>.</td></tr>
+        <tr><td>Battery is weak or worn</td><td>Software can't fix this. Use <span class="ui">Battery saver</span> and consider a battery replacement.</td></tr>
+      </tbody>
+    </table>
+    <p>On Android 8 to 13, the Home <span class="ui">Boost</span> button does a <b>Quick boost</b> right away. On Android 14 and newer, Android only lets the one-time setup speed up other apps, so Home shows <span class="ui">Boost needs a one-time setup</span>. That's honest, not broken.</p>
+
+    <h2 id="setup">4. One-time setup (Power tools)</h2>
+    <p>This unlocks Deep boost, Battery drainers, Debloat, Fix-ups and the Report. It takes about 2 minutes and you do it once. Open <span class="ui">Power tools → Set up</span>; each step turns green when it's done.</p>
+    <ol class="steps">
+      <li><b>Turn on Developer options.</b> Tap <span class="ui">Open About phone</span>, then tap the build number 7 times:
+        <br><span class="fine">Xiaomi/Redmi/POCO: "MIUI version" or "OS version". Samsung: Software information → "Build number". OPPO/realme/OnePlus: About device → Version → "Build number". Vivo: Software version → "Build number". Others: "Build number".</span></li>
+      <li><b>Connect to Wi-Fi.</b> Wireless debugging only works on Wi-Fi (any Wi-Fi, even a hotspot from another phone).</li>
+      <li><b>Pair this phone.</b> Tap <span class="ui">Open Developer options</span>, turn on <span class="ui">Wireless debugging</span>, then tap <span class="ui">Pair device with pairing code</span>. Keep that window open. Allow PhoneSaar's notification, then type the 6-digit code into the notification's box.</li>
+      <li><b>Automatic reconnect</b> is turned on for you. From now on the widget and Boost reconnect by themselves when you're on Wi-Fi.</li>
+    </ol>
+    <div class="note">
+      <h3>Phone says "blocked"?</h3>
+      <p>Some brands block changes until you allow them, in Developer options:<br><b>OPPO / realme / OnePlus:</b> turn on <span class="ui">Disable permission monitoring</span>.<br><b>Xiaomi / Redmi / POCO:</b> turn on <span class="ui">USB debugging (Security settings)</span>.<br>Then reconnect. PhoneSaar shows "blocked by &lt;brand&gt;" instead of pretending it worked.</p>
+    </div>
+    <p class="fine">Android 8 to 10 has no wireless pairing: connect the phone to a computer once and run the command the app shows, then tap <span class="ui">Connect to this phone</span>.</p>
+
+    <h2 id="boost">5. Boost properly</h2>
+    <p>Open <span class="ui">Power tools → Deep boost</span>. It closes background apps, tidies storage (TRIM) and speeds up animations. Nothing is deleted and nobody is logged out.</p>
+    <ol class="steps">
+      <li>Set <span class="ui">Animation speed</span> to <b>Faster (0.5x)</b>. This is the change you'll feel most: every screen opens in half the time. <b>No animations</b> is fastest but feels abrupt.</li>
+      <li>Leave <span class="ui">Also clear temporary app files</span> off for a normal boost. Turn it on when you need space (section 6).</li>
+      <li>Tap <span class="ui">Boost now</span>. You'll see free memory before and after, for example "Deep boost done. Free memory 18% to 41%".</li>
+    </ol>
+    <div class="note">
+      <h3>Don't over-boost</h3>
+      <p>Android keeps apps in memory on purpose, so they open fast. Boosting every few minutes makes apps reload and can use more battery. Boost when the phone feels slow, after a heavy game, or once a day from the widget.</p>
+    </div>
+
+    <h2 id="space">6. Free up storage space</h2>
+    <p>Work through these in order. Each step is safe; the last ones are your choice because they touch your own files.</p>
+    <ol class="steps">
+      <li><b>Clear temporary app files.</b> In <span class="ui">Deep boost</span>, turn on <span class="ui">Also clear temporary app files</span> and tap <span class="ui">Boost now</span>. This empties app caches across the phone and never logs you out. Apps rebuild some cache as you use them, so this is a monthly job, not a daily one.</li>
+      <li><b>Use your phone's own cleaner.</b> On Home, tap <span class="ui">Free up storage</span>. It opens your phone's built-in storage screen, where you can see what's taking space and clear junk, duplicates and large files.</li>
+      <li><b>Clean WhatsApp media.</b> In WhatsApp: <span class="ui">Settings → Storage and data → Manage storage</span>. Sort by size, delete old forwarded videos, and turn off auto-download for videos. This is often the biggest single win.</li>
+      <li><b>Back up and free photos.</b> If you use Google Photos with backup on: <span class="ui">Profile → Free up space</span> removes only the copies already backed up.</li>
+      <li><b>Empty Downloads and remove apps you don't use.</b> Old APKs, PDFs and videos pile up in Downloads. Uninstall apps yourself from Settings; PhoneSaar never uninstalls.</li>
+    </ol>
+    <p class="fine">Turning off bloat (section 8) mainly frees memory and battery, not much storage, because the app stays installed so it can be undone.</p>
+
+    <h2 id="battery">7. Stop battery drainers</h2>
+    <ol class="steps">
+      <li>Open <span class="ui">Power tools → Battery drainers</span>. You'll see the apps that used the most battery since the last full charge, and anything busy right now.</li>
+      <li>For an app you don't need running in the background (shopping, games, social apps you only open sometimes), tap <span class="ui">Limit in the background</span> → <span class="ui">Limit it</span>. You can still open and use it normally.</li>
+      <li>Don't limit apps you need to notify you instantly. Banking, UPI, WhatsApp, phone, SMS and similar are <b>Protected</b>, and PhoneSaar won't limit them.</li>
+    </ol>
+    <p>If something busy like "dex2oat" or Play Store shows up, the phone is installing or optimising apps. Let it finish on charge; it cools down by itself.</p>
+
+    <h2 id="debloat">8. Turn off bloat</h2>
+    <p>Open <span class="ui">Power tools → Debloat</span>. PhoneSaar lists only the pre-installed extras it recognises (ad, tracking and duplicate apps from Xiaomi, Samsung, OPPO, Vivo, Facebook stubs and more), with what each one does, when you last used it and how much memory it takes.</p>
+    <table class="gtable">
+      <tbody>
+        <tr><td><span class="tag">Safe to turn off</span></td><td>Turn off freely if you don't use it.</td></tr>
+        <tr><td><span class="tag warn">Be careful</span></td><td>Read the note first. Leave it on if you're unsure.</td></tr>
+      </tbody>
+    </table>
+    <p>Tap <span class="ui">Turn off</span> and confirm. Nothing is uninstalled, and Undo turns it back on. Do a few at a time and use the phone for a day before turning off more, so you know what changed if something feels off. If it says "This device looks clean", there's nothing to do.</p>
+
+    <h2 id="fixups">9. Fix-ups</h2>
+    <p><span class="ui">Power tools → Fix-ups</span> has small one-tap fixes. Each one asks first and can be undone.</p>
+    <ul class="tick-list">
+      <li><b>Turn location on</b> at full accuracy, if maps or delivery apps can't find you.</li>
+      <li><b>Set animation speed</b>, same as in Deep boost.</li>
+      <li><b>Quicker touch and hold</b>, so long-press menus open faster.</li>
+      <li><b>For one app:</b> allow Camera, Microphone, Location, Contacts or Notifications, or <b>Keep this app's permissions</b> so Android stops removing them when you don't open the app for a while.</li>
+    </ul>
+
+    <h2 id="report">10. Check the result</h2>
+    <p><span class="ui">Power tools → Before and after report</span> shows the phone as it was when you connected next to how it is now: free memory, free storage, battery and temperature, animation speed, and what's busiest. Tap <span class="ui">Refresh report</span> after changes to confirm they worked.</p>
+
+    <h2 id="undo">11. Undo anything</h2>
+    <p><span class="ui">Power tools → Undo</span> lists every change with the time. Put back one item, or everything at once. If an app stops behaving after Debloat or a battery limit, start here.</p>
+
+    <h2 id="widget">12. Widget and quick tile</h2>
+    <ul class="tick-list">
+      <li><b>Widget:</b> on Home tap <span class="ui">Add Boost to the home screen</span>, or long-press an empty spot → <span class="ui">Widgets</span> → <span class="ui">PhoneSaar Boost</span>. It shows free memory and the last boost; tap <span class="ui">Boost</span>.</li>
+      <li><b>Quick Settings tile:</b> tap <span class="ui">Add Boost to quick settings</span>, or swipe down twice, tap the pencil and drag <span class="ui">PhoneSaar Boost</span> into your tiles.</li>
+    </ul>
+    <p>With setup done and Wi-Fi on, these do a Deep boost. Without Wi-Fi they do a Quick boost and say so.</p>
+
+    <h2 id="other">13. TV, another phone, or a computer</h2>
+    <ul class="tick-list">
+      <li><b>Another phone or Android TV on the same Wi-Fi:</b> <span class="ui">Power tools → Other device</span>. Turn on Wireless debugging on that device, tap <span class="ui">Pair device with pairing code</span> there, then type its IP address, pairing code and ports. Older phones and TVs can use <span class="ui">adb tcpip 5555</span> instead.</li>
+      <li><b>From a computer:</b> open the <a href="./app/">web app</a> in Chrome or Edge, connect the phone by USB cable with <span class="ui">USB debugging</span> on, and use the same features.</li>
+    </ul>
+    <p>Streaming apps, launchers and remote services on TVs are protected, so the TV keeps working.</p>
+
+    <h2 id="routine">14. Your routine</h2>
+    <table class="gtable">
+      <thead><tr><th>When</th><th>What</th><th>Time</th></tr></thead>
+      <tbody>
+        <tr><td>Daily, or when slow</td><td>Tap Boost on the widget.</td><td>2 sec</td></tr>
+        <tr><td>Weekly</td><td>Glance at Home. Check Battery drainers if battery or heat looks bad.</td><td>1 min</td></tr>
+        <tr><td>Monthly</td><td>Deep boost with temporary files on. Clean WhatsApp media and Downloads.</td><td>5 min</td></tr>
+        <tr><td>Once</td><td>Setup, animation speed 0.5x, Debloat.</td><td>10 min</td></tr>
+      </tbody>
+    </table>
+
+    <h2 id="help">15. If something doesn't work</h2>
+    <div class="acc">
+      <details><summary>Pairing fails or says "The pairing window is not open"</summary><div class="acc-body"><p>Keep the <b>Pair device with pairing code</b> screen open while you type the code. If it closed, tap it again for a new code. Both must be on the same Wi-Fi.</p></div></details>
+      <details><summary>"Paired, but could not connect"</summary><div class="acc-body"><p>Check that <b>Wireless debugging</b> is still on and you're on Wi-Fi. Some phones turn it off when Wi-Fi changes; turn it back on and tap <b>Connect again</b>.</p></div></details>
+      <details><summary>An action says "blocked by &lt;brand&gt;"</summary><div class="acc-body"><p>Apply the brand's switch from the note in section 4, then reconnect and try again.</p></div></details>
+      <details><summary>Boost says it needs setup</summary><div class="acc-body"><p>On Android 14 and newer, only Power tools can speed up other apps. Do section 4 once.</p></div></details>
+      <details><summary>An app stopped notifying me or behaves oddly</summary><div class="acc-body"><p>Open <b>Undo</b> and put back the last Debloat or battery limit for that app.</p></div></details>
+      <details><summary>Storage barely changed after boosting</summary><div class="acc-body"><p>A normal boost frees memory, not storage. For space, turn on <b>Also clear temporary app files</b> and follow section 6; your own videos and media are usually what's filling the phone.</p></div></details>
+      <details><summary>Should I turn Developer options off afterwards?</summary><div class="acc-body"><p>You can turn off <b>Wireless debugging</b> when you're done; it only works on Wi-Fi with your pairing anyway. Leaving Developer options on is fine, but the widget's Deep boost needs Wireless debugging reachable.</p></div></details>
+    </div>
+
+    <p style="margin-top:36px"><a class="btn btn-primary" href="https://github.com/pallavsharmaofficial/PhoneSaar/releases/download/latest/phonesaar.apk">Download PhoneSaar</a> <a class="btn" href="./">Back to home</a></p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div><p>Everything runs on your device and nothing is uploaded.</p></div>
+      <ul>
+        <li><a href="./">Home</a></li>
+        <li><a href="launcher.html">Launcher</a></li>
+        <li><a href="./app/">Web app</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="https://github.com/pallavsharmaofficial/PhoneSaar">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

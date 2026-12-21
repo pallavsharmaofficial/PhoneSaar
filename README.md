@@ -1,5 +1,6 @@
 <p align="center">
   <a href="https://pallavsharmaofficial.github.io/PhoneSaar/"><b>Website</b></a> ·
+  <a href="https://pallavsharmaofficial.github.io/PhoneSaar/guide.html"><b>How-to guide</b></a> ·
   <a href="https://pallavsharmaofficial.github.io/PhoneSaar/app/"><b>Open the web app</b></a> ·
   <a href="https://github.com/pallavsharmaofficial/PhoneSaar/releases/download/latest/phonesaar.apk"><b>Download the Android app</b></a>
 </p>
